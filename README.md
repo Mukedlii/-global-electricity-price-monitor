@@ -279,3 +279,13 @@ Data sources:
 ---
 
 **⚡ Monitor the pulse of European energy markets!**
+
+---
+
+## ▶️ Run it on Apify — no code, no setup
+
+This monitor is live as a pay-per-result Actor: **$0.02 per result**, runs in the cloud on a schedule, export to JSON/CSV/Excel.
+
+👉 **https://apify.com/mukedlii/global-electricity-price-monitor**
+
+More data tools from the same author: https://apify.com/mukedlii
